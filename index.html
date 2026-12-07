@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saurabh Jain — Software Developer &amp; Computer Science Student</title>
+  <meta
+    name="description"
+    content="Portfolio of Saurabh Jain — 2nd-year Computer Science and Design (CSD) student at MITS Gwalior, software developer, and competitive hackathon builder specializing in full-stack systems, AI/ML, and computer vision."
+  />
+  <meta name="theme-color" content="#090b10" />
+
+  <!-- Typography: Space Grotesk, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Subtle Ambient Grid & Cursor Spotlight -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-glow ambient-glow--top"></div>
+    <div class="ambient-glow ambient-glow--mid"></div>
+    <div class="cursor-spotlight" id="cursor-spotlight"></div>
+  </div>
+
+  <!-- =====================================================================
+       A. STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Saurabh Jain — Home">
+        <span class="brand-mark" aria-hidden="true">SJ</span>
+        <span class="brand-text">SAURABH JAIN</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">
+          Let's Connect
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#achievements" class="mobile-nav-link">Achievements</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-full mobile-cta">Let's Connect</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         B. HERO SECTION
+         ===================================================================== -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="identity-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Computer Science Student · Software Developer · Hackathon Enthusiast · Problem Solver</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-accent">Saurabh Jain.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Building meaningful digital experiences through code, creativity, and problem-solving.
+          </p>
+
+          <p class="hero-description">
+            I'm a Computer Science and Design student at MITS Gwalior, passionate about software engineering, full-stack development, AI/ML, and building solutions that solve real-world problems.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <a
+              href="assets/resume.pdf"
+              download="Saurabh_Jain_Resume.pdf"
+              class="btn btn-secondary"
+              id="resume-download-btn"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-social-row">
+            <a
+              href="https://www.linkedin.com/in/saurabh-jain-a9b6a9380/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              LinkedIn
+            </a>
+
+            <!-- Configurable GitHub URL managed via PORTFOLIO_CONFIG in script.js -->
+            <a
+              href="https://github.com/Saurabh-Jain-31"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              data-config-link="github"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+              </svg>
+              GitHub
+            </a>
+
+            <span class="location-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Gwalior, Madhya Pradesh, India
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Visual Column: Profile Frame + Interactive Developer Spec Card -->
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono-label">developer.profile</span>
+              <span class="badge-subtle">MITS · CSD</span>
+            </div>
+
+            <div class="profile-image-wrap">
+              <!-- Replace assets/profile.jpg with your professional portrait -->
+              <img
+                src="assets/profile.jpg"
+                alt="Saurabh Jain — Computer Science and Design Student"
+                class="profile-image"
+                onerror="this.onerror=null; this.src='assets/profile-placeholder.svg';"
+              />
+            </div>
+
+            <div class="profile-meta">
+              <div class="profile-meta-item">
+                <span class="meta-key">INSTITUTION</span>
+                <span class="meta-val">MITS Gwalior</span>
+              </div>
+              <div class="profile-meta-item">
+                <span class="meta-key">BRANCH / YEAR</span>
+                <span class="meta-val">CSD · 2nd Year</span>
+              </div>
+            </div>
+
+            <!-- Interactive Engineering Spec Switcher -->
+            <div class="interactive-console" aria-label="Engineering focus preview">
+              <div class="console-tabs" role="tablist">
+                <button type="button" class="console-tab active" role="tab" aria-selected="true" data-console="stack">Stack</button>
+                <button type="button" class="console-tab" role="tab" aria-selected="false" data-console="systems">Systems &amp; AI</button>
+                <button type="button" class="console-tab" role="tab" aria-selected="false" data-console="arena">Hackathons</button>
+              </div>
+              <pre class="console-output" id="console-output"><code><span class="code-dim">// Full-Stack &amp; Realtime Architecture</span>
+<span class="code-key">frontend</span>: [<span class="code-str">"React.js"</span>, <span class="code-str">"HTML5"</span>, <span class="code-str">"CSS3"</span>, <span class="code-str">"Vite"</span>],
+<span class="code-key">backend</span>:  [<span class="code-str">"Node.js"</span>, <span class="code-str">"Express"</span>, <span class="code-str">"WebSockets"</span>],
+<span class="code-key">data</span>:     [<span class="code-str">"MongoDB"</span>, <span class="code-str">"Redis"</span>, <span class="code-str">"MySQL"</span>]</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         C. ABOUT ME SECTION
+         ===================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / ABOUT ME</span>
+          <h2 class="section-title">Engineering practical software across the stack.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative card reveal">
+            <p class="lead-text">
+              I'm a second-year Computer Science and Design (CSD) student at Madhav Institute of Technology and Science (MITS), Gwalior, focused on turning complex technical ideas into reliable, user-centric software.
+            </p>
+            <p>
+              Whether architecting a real-time SIEM monitoring dashboard, building computer vision pipelines on GPU hardware, or writing a POSIX-compliant shell in C, I enjoy working close to the fundamentals while keeping interfaces clean and intuitive.
+            </p>
+            <p>
+              Competitive hackathons have shaped how I collaborate, ship under tight deadlines, and lead teams from problem framing to working prototypes—earning national and institutional recognition across engineering and business-tech arenas.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-stat">
+                <span class="stat-number">6</span>
+                <span class="stat-label">Featured Engineering Projects</span>
+              </div>
+              <div class="highlight-stat">
+                <span class="stat-number">1st</span>
+                <span class="stat-label">India Final · Quick Quest (168 Teams)</span>
+              </div>
+              <div class="highlight-stat">
+                <span class="stat-number">Top 22</span>
+                <span class="stat-label">Tech Zephyr 3.0 · IIT Bhubaneswar</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-pillars card reveal">
+            <h3 class="card-heading">Core Engineering Experience</h3>
+            <ul class="pillar-list">
+              <li class="pillar-item">
+                <span class="pillar-index">01</span>
+                <div>
+                  <strong>Frontend Development</strong>
+                  <p>Responsive, accessible interfaces using React.js, Vite, semantic HTML5, and modern CSS3.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">02</span>
+                <div>
+                  <strong>Backend Development</strong>
+                  <p>RESTful services, real-time WebSocket event streams, and authentication flows with Node.js, Express.js, and PHP.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">03</span>
+                <div>
+                  <strong>AI &amp; Machine Learning Applications</strong>
+                  <p>Synthetic image forensics, LLM concepts, and applied inference pipelines.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">04</span>
+                <div>
+                  <strong>Computer Vision</strong>
+                  <p>Real-time detection, tracking, and facial analysis using YOLOv8, ByteTrack, MediaPipe, DeepFace, and OpenCV.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">05</span>
+                <div>
+                  <strong>Database Management</strong>
+                  <p>Data modeling, log persistence, and caching across MySQL, MongoDB, MongoDB Atlas, and Redis.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">06</span>
+                <div>
+                  <strong>Linux &amp; Systems Programming</strong>
+                  <p>Process execution, POSIX APIs in C, containerized workflows with Docker, and Ubuntu/Linux environments.</p>
+                </div>
+              </li>
+              <li class="pillar-item">
+                <span class="pillar-index">07</span>
+                <div>
+                  <strong>Collaborative Hackathon Projects</strong>
+                  <p>Leading cross-functional teams, owning UI/UX and architecture, and delivering under competitive timelines.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         D. TECHNICAL SKILLS SECTION
+         ===================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / TECHNICAL SKILLS</span>
+          <h2 class="section-title">Technologies &amp; engineering toolkit.</h2>
+          <p class="section-subtitle">
+            Structured across languages, web engineering, data systems, computer vision, and developer tooling.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </span>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="badge-group">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">C</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">SQL</span>
+              <span class="tech-badge">PHP</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 9h18M9 21V9" />
+                </svg>
+              </span>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="badge-group">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">React.js</span>
+              <span class="tech-badge">Vite</span>
+              <span class="tech-badge">Responsive Web Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
+              </span>
+              <h3>Backend &amp; Database</h3>
+            </div>
+            <div class="badge-group">
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">Express.js</span>
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">MongoDB Atlas</span>
+              <span class="tech-badge">Redis</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </span>
+              <h3>AI / ML &amp; Computer Vision</h3>
+            </div>
+            <div class="badge-group">
+              <span class="tech-badge">YOLOv8</span>
+              <span class="tech-badge">ByteTrack</span>
+              <span class="tech-badge">MediaPipe</span>
+              <span class="tech-badge">DeepFace</span>
+              <span class="tech-badge">OpenCV</span>
+              <span class="tech-badge">AI-Powered Image Analysis</span>
+              <span class="tech-badge">Large Language Model Concepts</span>
+            </div>
+          </article>
+
+          <article class="skill-card card reveal skill-card--wide">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </span>
+              <h3>Tools &amp; Technologies</h3>
+            </div>
+            <div class="badge-group">
+              <span class="tech-badge">Git &amp; GitHub</span>
+              <span class="tech-badge">VS Code</span>
+              <span class="tech-badge">Linux / Ubuntu</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">MATLAB</span>
+              <span class="tech-badge">Splunk</span>
+              <span class="tech-badge">REST APIs</span>
+              <span class="tech-badge">WebSockets</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         E. FEATURED PROJECTS SECTION
+         ===================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-eyebrow">03 / FEATURED PROJECTS</span>
+            <h2 class="section-title">Selected builds &amp; technical systems.</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack &amp; Security</button>
+            <button type="button" class="filter-btn" data-filter="ai">AI &amp; Vision</button>
+            <button type="button" class="filter-btn" data-filter="systems">Systems &amp; UI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. SentinelStream -->
+          <article class="project-card card reveal" data-category="fullstack">
+            <div class="project-media">
+              <img
+                src="assets/project-images/sentinelstream.svg"
+                alt="SentinelStream SIEM &amp; Security Monitoring Dashboard preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag">Security &amp; Full-Stack</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>SentinelStream – SIEM &amp; Security Monitoring Dashboard</h3>
+              </div>
+              <p class="project-desc">
+                A security monitoring platform engineered to provide real-time visibility into network threats, attack patterns, and suspicious system activities.
+              </p>
+
+              <ul class="project-features">
+                <li>Real-time threat monitoring &amp; live threat feed via WebSockets</li>
+                <li>Network traffic analytics, system health monitoring &amp; historical log exploration</li>
+                <li>MITRE ATT&amp;CK-mapped attack analysis</li>
+                <li>Manual IP blocking/unblocking, Redis temporary IP blocks &amp; MongoDB security logs</li>
+              </ul>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Full-Stack Architecture, Real-Time WebSocket Pipeline &amp; Security Dashboard</p>
+                <p><strong>Outcome:</strong> End-to-end containerized SIEM platform with ephemeral Redis enforcement and persistent MongoDB audit trails.</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">MongoDB</span>
+                <span class="tech-badge">Redis</span>
+                <span class="tech-badge">WebSockets</span>
+                <span class="tech-badge">Docker</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="GitHub repository URL for SentinelStream"
+                >
+                  GitHub Repo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="Live demo URL for SentinelStream"
+                >
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Classroom Engagement Monitoring System -->
+          <article class="project-card card reveal" data-category="ai fullstack">
+            <div class="project-media">
+              <img
+                src="assets/project-images/classroom-cv.svg"
+                alt="Classroom Engagement Monitoring System computer vision pipeline preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag">Computer Vision &amp; AI</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>Classroom Engagement Monitoring System</h3>
+              </div>
+              <p class="project-desc">
+                An AI-powered classroom monitoring solution that analyzes student presence and engagement metrics in real time using multi-stage computer vision.
+              </p>
+
+              <ul class="project-features">
+                <li>YOLOv8 object detection paired with ByteTrack multi-object tracking</li>
+                <li>MediaPipe integration and DeepFace with Facenet512 facial analysis</li>
+                <li>Real-time monitoring dashboard backed by Express.js and MongoDB Atlas</li>
+                <li>Benchmarked on an NVIDIA RTX 4050 GPU at ~15–17 FPS in the reported setup</li>
+              </ul>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Computer Vision Pipeline &amp; Real-Time Tracking Implementation</p>
+                <p><strong>Outcome:</strong> Built for Hacksagon – IIITM Gwalior, achieving 15–17 FPS end-to-end inference on RTX 4050 hardware.</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">YOLOv8</span>
+                <span class="tech-badge">ByteTrack</span>
+                <span class="tech-badge">MediaPipe</span>
+                <span class="tech-badge">DeepFace</span>
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Express.js</span>
+                <span class="tech-badge">MongoDB Atlas</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="GitHub repository URL for Classroom Engagement Monitoring System"
+                >
+                  GitHub Repo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="Demo URL for Classroom Engagement Monitoring System"
+                >
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Pixel Truth -->
+          <article class="project-card card reveal" data-category="ai">
+            <div class="project-media">
+              <img
+                src="assets/project-images/pixel-truth.svg"
+                alt="Pixel Truth AI-Generated Image Detection preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag">AI Forensics · Rank 10</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>Pixel Truth – AI-Generated Image Detection</h3>
+              </div>
+              <p class="project-desc">
+                An AI forensics and media verification project developed for Hack'Vento 2K26 to identify synthetic and manipulated visual content using image analysis and supporting OSINT techniques.
+              </p>
+
+              <ul class="project-features">
+                <li>Analyzed a large-scale dataset of approximately 100,000 images</li>
+                <li>AI-generated image detection targeting synthetic artifacts and manipulation</li>
+                <li>OSINT-based investigation workflow for supporting provenance evidence</li>
+              </ul>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Team Leader</p>
+                <p><strong>Outcome:</strong> Secured Rank 10 at Hack'Vento 2K26 (GDG Indore / IET DAVV).</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge">AI Image Analysis</span>
+                <span class="tech-badge">OSINT Techniques</span>
+                <span class="tech-badge">Computer Vision</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="GitHub repository URL for Pixel Truth"
+                >
+                  GitHub Repo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="Live demo URL for Pixel Truth"
+                >
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. NovaShell -->
+          <article class="project-card card reveal" data-category="systems">
+            <div class="project-media">
+              <img
+                src="assets/project-images/novashell.svg"
+                alt="NovaShell Custom POSIX Shell terminal preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag">Systems Programming</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>NovaShell – Custom POSIX Shell</h3>
+              </div>
+              <p class="project-desc">
+                A collaborative command-line shell implementation written in C for Linux environments, exploring low-level process lifecycle management and POSIX command execution.
+              </p>
+
+              <ul class="project-features">
+                <li>Interactive Read-Eval-Print Loop (REPL) for command input</li>
+                <li>Command parsing and tokenization into argument vectors</li>
+                <li>Process creation and execution using Linux/POSIX <code>execvp</code></li>
+                <li>Modular shell architecture and command handling</li>
+              </ul>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Collaborative Systems Developer</p>
+                <p><strong>Outcome:</strong> Working POSIX-oriented CLI shell demonstrating low-level process control in C.</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">C</span>
+                <span class="tech-badge">Linux</span>
+                <span class="tech-badge">POSIX APIs</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="GitHub repository URL for NovaShell"
+                >
+                  GitHub Repo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. AyuTrace -->
+          <article class="project-card card reveal" data-category="systems fullstack">
+            <div class="project-media">
+              <img
+                src="assets/project-images/ayutrace.svg"
+                alt="AyuTrace Healthcare-Oriented Application UI preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag">Healthcare UI · 3rd Place</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>AyuTrace – Healthcare-Oriented Application</h3>
+              </div>
+              <p class="project-desc">
+                A healthcare-oriented web application built during HackIgnite 1.0 at MITS Gwalior with Team Blockbuilders, centered on clarity, usability, and clean frontend execution.
+              </p>
+
+              <ul class="project-features">
+                <li>Intuitive, user-friendly healthcare interface built with React.js</li>
+                <li>End-to-end UI/UX design focused on accessible user flows</li>
+                <li>Rapid collaborative product iteration under hackathon constraints</li>
+              </ul>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Frontend Development &amp; UI/UX Design (Team Blockbuilders)</p>
+                <p><strong>Outcome:</strong> 3rd Position among 50+ teams at HackIgnite 1.0 (Dec 2025) &amp; Republic Day recognition.</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">React.js</span>
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">UI/UX Design</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="GitHub repository URL for AyuTrace"
+                >
+                  GitHub Repo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="Live demo URL for AyuTrace"
+                >
+                  Live Demo
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Quick Quest -->
+          <article class="project-card project-card--featured card reveal" data-category="ai systems">
+            <div class="project-media">
+              <img
+                src="assets/project-images/quick-quest.svg"
+                alt="Quick Quest AI Business Quiz India Final Champion preview"
+                loading="lazy"
+              />
+              <span class="project-category-tag project-category-tag--winner">1st Place · India Final</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-title-row">
+                <h3>Quick Quest – AI Business Quiz</h3>
+              </div>
+
+              <div class="achievement-callout">
+                <strong>National Champion (1st / 168 Teams):</strong> Ranked 16th in Round 1 and climbed to 1st Position in the ISBM Bangalore India Final (Nov 2025).
+              </div>
+
+              <p class="project-desc">
+                A competitive AI and business knowledge quiz project developed for the ISBM Bangalore national competition, combining analytical strategy with rapid problem-solving.
+              </p>
+
+              <div class="project-meta-block">
+                <p><strong>Role:</strong> Team Leader (alongside Ajay Meena)</p>
+                <p><strong>Outcome:</strong> 1st Position in India Final against 168 teams; honored with MITS Day recognition and a Meritocracy Award.</p>
+              </div>
+
+              <div class="badge-group project-tech">
+                <span class="tech-badge">AI Concepts</span>
+                <span class="tech-badge">Business Strategy</span>
+                <span class="tech-badge">Team Leadership</span>
+              </div>
+
+              <div class="project-links">
+                <a
+                  href="#contact"
+                  class="project-link placeholder-link"
+                  data-placeholder-link="Project repository or summary link for Quick Quest"
+                >
+                  Project Details
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         F. ACHIEVEMENTS AND HACKATHONS SECTION
+         ===================================================================== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / ACHIEVEMENTS &amp; HACKATHONS</span>
+          <h2 class="section-title">Competitive milestones &amp; recognition.</h2>
+          <p class="section-subtitle">
+            Verified outcomes across national competitions, institutional hackathons, and technical events.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-date">2026</span>
+                <span class="rank-badge">Rank 10</span>
+              </div>
+              <h3>Hack'Vento 2K26 — GDG Indore / IET DAVV</h3>
+              <p class="timeline-role">Team Leader · Pixel Truth</p>
+              <p>
+                Led Team Pixel Truth to Rank 10 by developing an AI-generated image detection solution combining synthetic media analysis on ~100,000 images with OSINT investigation workflows.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-date">December 2025</span>
+                <span class="rank-badge">3rd Position · 50+ Teams</span>
+              </div>
+              <h3>HackIgnite 1.0 — MITS Gwalior</h3>
+              <p class="timeline-role">Team Blockbuilders · Frontend &amp; UI/UX</p>
+              <p>
+                Secured 3rd position among 50+ competing teams by building AyuTrace, leading frontend development and UI/UX design. Received institutional recognition during Republic Day celebrations.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker timeline-marker--gold" aria-hidden="true"></div>
+            <div class="timeline-card card timeline-card--highlight">
+              <div class="timeline-top">
+                <span class="timeline-date">November 2025</span>
+                <span class="rank-badge rank-badge--winner">1st Position · India Final (168 Teams)</span>
+              </div>
+              <h3>Quick Quest — ISBM Bangalore</h3>
+              <p class="timeline-role">Team Leader (with Ajay Meena)</p>
+              <p>
+                Competed against 168 teams nationwide—advancing from 16th place in the first round to clinch 1st position in the India Final. Honored with MITS Day recognition and a Meritocracy Award.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-date">October 2025</span>
+                <span class="rank-badge">Top 22 / 1,178 Teams</span>
+              </div>
+              <h3>Tech Zephyr 3.0 — IIT Bhubaneswar</h3>
+              <p class="timeline-role">Frontend Website Development</p>
+              <p>
+                Selected among the Top 22 teams out of 1,178 participating teams nationwide—marking my first major frontend website development experience at a national technical fest.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-top">
+                <span class="timeline-date">Hackathon</span>
+                <span class="rank-badge">Computer Vision Build</span>
+              </div>
+              <h3>Hacksagon — IIITM Gwalior</h3>
+              <p class="timeline-role">AI &amp; Computer Vision Engineer</p>
+              <p>
+                Engineered an AI-powered Classroom Engagement Monitoring System integrating YOLOv8, ByteTrack, MediaPipe, and DeepFace for real-time tracking and engagement analytics.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         G & H. EDUCATION & WHAT I'M EXPLORING
+         ===================================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="edu-explore-grid">
+          <!-- G. Education -->
+          <div class="reveal">
+            <div class="section-header">
+              <span class="section-eyebrow">05 / EDUCATION</span>
+              <h2 class="section-title">Academic foundation.</h2>
+            </div>
+
+            <article class="education-card card">
+              <div class="edu-badge-row">
+                <span class="edu-year-pill">2nd Year · Undergraduate</span>
+                <span class="edu-location">Gwalior, Madhya Pradesh, India</span>
+              </div>
+
+              <h3>Madhav Institute of Technology and Science (MITS), Gwalior</h3>
+              <p class="edu-degree">Undergraduate Engineering</p>
+              <p class="edu-branch">Branch: <strong>Computer Science and Design (CSD)</strong></p>
+
+              <div class="edu-divider"></div>
+
+              <p class="edu-summary">
+                Combining core computer science fundamentals with human-centered design principles—applying coursework directly to full-stack applications, systems programming, and competitive hackathons.
+              </p>
+            </article>
+          </div>
+
+          <!-- H. Professional Journey / What I'm Exploring -->
+          <div class="reveal" id="exploring">
+            <div class="section-header">
+              <span class="section-eyebrow">06 / CURRENT FOCUS</span>
+              <h2 class="section-title">What I'm exploring.</h2>
+            </div>
+
+            <article class="exploring-card card">
+              <p class="exploring-intro">
+                Continuously deepening my engineering fundamentals and expanding into scalable systems through self-driven projects and technical competitions:
+              </p>
+
+              <ul class="exploring-list">
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Data Structures and Algorithms</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Software Engineering</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Full-Stack Development</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Artificial Intelligence and Machine Learning</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Cloud Computing</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Linux and Systems Programming</span>
+                </li>
+                <li>
+                  <span class="explore-dot" aria-hidden="true"></span>
+                  <span>Building innovative products and participating in hackathons</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         I. CONTACT SECTION
+         ===================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">07 / CONTACT</span>
+          <h2 class="section-title">Have an idea? Let's build something great together.</h2>
+          <p class="section-subtitle">
+            Open to collaborating on software engineering projects, hackathons, and technical problem-solving.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-info-sub">
+              Reach out via email or connect on LinkedIn and GitHub.
+            </p>
+
+            <div class="contact-channel-list">
+              <a href="mailto:smhkrjain31@gmail.com" class="contact-channel">
+                <span class="channel-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-label">Email</span>
+                  <span class="channel-value">smhkrjain31@gmail.com</span>
+                </div>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/saurabh-jain-a9b6a9380/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-channel"
+              >
+                <span class="channel-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-label">LinkedIn</span>
+                  <span class="channel-value">linkedin.com/in/saurabh-jain-a9b6a9380</span>
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/Saurabh-Jain-31"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-channel"
+                data-config-link="github"
+              >
+                <span class="channel-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="channel-label">GitHub</span>
+                  <span class="channel-value" data-config-label="github">github.com/Saurabh-Jain-31</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form UI (static frontend; uses mailto fallback honestly) -->
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject">Subject</label>
+              <input
+                type="text"
+                id="contact-subject"
+                name="subject"
+                placeholder="Project collaboration, hackathon, or inquiry"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about what you're building..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">
+                Send Message
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+
+              <p class="form-note">
+                Static HTML/CSS form UI — submitting prepares an email draft via your mail client or copies your message (no backend server attached).
+              </p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       J. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="brand-mark" aria-hidden="true">SJ</span>
+          <span class="brand-text">Saurabh Jain</span>
+        </a>
+        <p class="footer-tagline">
+          Computer Science &amp; Design Student · Software Developer · MITS Gwalior
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a
+          href="mailto:smhkrjain31@gmail.com"
+          aria-label="Email Saurabh Jain"
+          class="icon-btn"
+          title="smhkrjain31@gmail.com"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/saurabh-jain-a9b6a9380/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Saurabh Jain on LinkedIn"
+          class="icon-btn"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+
+        <a
+          href="https://github.com/Saurabh-Jain-31"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Saurabh Jain on GitHub"
+          class="icon-btn"
+          data-config-link="github"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Saurabh Jain. All rights reserved.</p>
+      <a href="mailto:smhkrjain31@gmail.com" class="footer-email">smhkrjain31@gmail.com</a>
+    </div>
+  </footer>
+
+  <!-- Toast notification for placeholder links / missing resume.pdf -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

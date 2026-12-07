@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0B0E14"/>
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.5">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640"/>
+    <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <rect x="44" y="36" width="552" height="288" rx="10" fill="#0F141E" stroke="#263144"/>
+  <!-- Left Forensic Scan Panel -->
+  <rect x="66" y="58" width="246" height="244" rx="8" fill="#0B1018" stroke="#1E293B"/>
+  <rect x="86" y="80" width="206" height="150" rx="6" fill="#131B29" stroke="#263144"/>
+  <!-- Pixel Grid & Scan Line -->
+  <g fill="#1E293B">
+    <rect x="102" y="96" width="22" height="22" rx="2"/><rect x="130" y="96" width="22" height="22" rx="2"/><rect x="158" y="96" width="22" height="22" rx="2"/><rect x="186" y="96" width="22" height="22" rx="2"/><rect x="214" y="96" width="22" height="22" rx="2"/><rect x="242" y="96" width="22" height="22" rx="2"/>
+    <rect x="102" y="124" width="22" height="22" rx="2"/><rect x="130" y="124" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.35"/><rect x="158" y="124" width="22" height="22" rx="2"/><rect x="186" y="124" width="22" height="22" rx="2" fill="#818CF8" fill-opacity="0.4"/><rect x="214" y="124" width="22" height="22" rx="2"/><rect x="242" y="124" width="22" height="22" rx="2"/>
+    <rect x="102" y="152" width="22" height="22" rx="2"/><rect x="130" y="152" width="22" height="22" rx="2"/><rect x="158" y="152" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.25"/><rect x="186" y="152" width="22" height="22" rx="2"/><rect x="214" y="152" width="22" height="22" rx="2" fill="#38BDF8" fill-opacity="0.45"/><rect x="242" y="152" width="22" height="22" rx="2"/>
+  </g>
+  <line x1="86" y1="156" x2="292" y2="156" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="86" y="260" fill="#94A3B8" font-family="monospace" font-size="10">DATASET SCALE</text>
+  <text x="86" y="282" fill="#E2E8F0" font-family="monospace" font-weight="600" font-size="15">~100,000 IMAGES</text>
+  <!-- Right OSINT & Classification -->
+  <rect x="328" y="58" width="248" height="244" rx="8" fill="#131B29" stroke="#1E293B"/>
+  <text x="348" y="86" fill="#94A3B8" font-family="monospace" font-size="10">PIXEL TRUTH · FORENSICS</text>
+  <rect x="348" y="102" width="208" height="52" rx="6" fill="#0B1018" stroke="#1E293B"/>
+  <text x="362" y="122" fill="#64748B" font-family="monospace" font-size="9">DETECTION LAYER</text>
+  <text x="362" y="140" fill="#38BDF8" font-family="monospace" font-size="12">Synthetic Artifact Scan</text>
+  <rect x="348" y="166" width="208" height="52" rx="6" fill="#0B1018" stroke="#1E293B"/>
+  <text x="362" y="186" fill="#64748B" font-family="monospace" font-size="9">EVIDENCE PIPELINE</text>
+  <text x="362" y="204" fill="#818CF8" font-family="monospace" font-size="12">OSINT Cross-Verification</text>
+  <rect x="348" y="230" width="208" height="52" rx="6" fill="#0B1018" stroke="#1E293B"/>
+  <text x="362" y="250" fill="#64748B" font-family="monospace" font-size="9">HACK'VENTO 2K26</text>
+  <text x="362" y="268" fill="#34D399" font-family="monospace" font-weight="600" font-size="12">Rank 10 · Team Leader</text>
+</svg>

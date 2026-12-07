@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0B0E14"/>
+  <g stroke="#1E293B" stroke-width="0.6" opacity="0.5">
+    <path d="M0 60H640M0 120H640M0 180H640M0 240H640M0 300H640"/>
+    <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360"/>
+  </g>
+  <!-- Terminal Frame -->
+  <rect x="54" y="42" width="532" height="276" rx="10" fill="#090D13" stroke="#263144"/>
+  <rect x="54" y="42" width="532" height="34" rx="10" fill="#121824"/>
+  <circle cx="76" cy="59" r="4.5" fill="#334155"/>
+  <circle cx="92" cy="59" r="4.5" fill="#334155"/>
+  <circle cx="108" cy="59" r="4.5" fill="#334155"/>
+  <text x="132" y="63" fill="#94A3B8" font-family="monospace" font-size="11">novashell — POSIX C REPL (/bin/nova)</text>
+  <text x="76" y="106" fill="#38BDF8" font-family="monospace" font-size="13">nova&gt;</text>
+  <text x="128" y="106" fill="#E2E8F0" font-family="monospace" font-size="13">ls -la ./src</text>
+  <text x="76" y="132" fill="#64748B" font-family="monospace" font-size="11">[tokenize] -&gt; ["ls", "-la", "./src", NULL]</text>
+  <text x="76" y="152" fill="#818CF8" font-family="monospace" font-size="11">[fork/execvp] -&gt; pid 4821 exited (status 0)</text>
+  <text x="76" y="190" fill="#38BDF8" font-family="monospace" font-size="13">nova&gt;</text>
+  <text x="128" y="190" fill="#E2E8F0" font-family="monospace" font-size="13">uname -srm</text>
+  <text x="76" y="214" fill="#94A3B8" font-family="monospace" font-size="12">Linux x86_64 POSIX.1-2008</text>
+  <text x="76" y="252" fill="#38BDF8" font-family="monospace" font-size="13">nova&gt;</text>
+  <rect x="128" y="240" width="9" height="16" fill="#38BDF8"/>
+  <rect x="76" y="274" width="488" height="26" rx="4" fill="#111827"/>
+  <text x="90" y="291" fill="#64748B" font-family="monospace" font-size="10.5">C · POSIX APIs · fork() · execvp() · waitpid() · Interactive REPL</text>
+</svg>
